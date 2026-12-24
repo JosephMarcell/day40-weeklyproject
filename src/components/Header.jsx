@@ -21,7 +21,7 @@ function Header({
   return (
     <header className="flex justify-between items-center mb-9 py-5 px-10 z-50 sticky top-0 bg-[#f5f5f5]">
       <Link to="/" className="logo flex items-center">
-        <img src={logo} alt="Digilapak Logo" className="block" />
+        <img src={logo} alt="Digilapak Logo" width="170" height="42" className="block" />
       </Link>
 
       <button
