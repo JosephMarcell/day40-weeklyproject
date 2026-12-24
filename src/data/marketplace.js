@@ -1,6 +1,5 @@
 export const navLinks = [
-  { label: 'Explore', href: '#' },
-  { label: 'Categories', href: '#categories' },
+  { label: 'All Product', to: '/all-product' },
   { label: 'Featured Product', href: '#featured-product' },
 ]
 

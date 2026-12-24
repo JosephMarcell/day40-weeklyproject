@@ -39,9 +39,15 @@ function Header({
         >
           {navLinks.map((link) => (
             <li key={link.label}>
-              <a href={link.href} className="font-medium">
-                {link.label}
-              </a>
+              {link.to ? (
+                <Link to={link.to} className="font-medium">
+                  {link.label}
+                </Link>
+              ) : (
+                <a href={link.href} className="font-medium">
+                  {link.label}
+                </a>
+              )}
             </li>
           ))}
 
