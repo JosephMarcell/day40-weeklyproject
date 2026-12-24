@@ -48,13 +48,14 @@ export function AllProducts() {
   }
 
   return (
-    <main className="max-w-[960px] mx-auto px-8 md:px-0 py-8">
+    <main className="max-w-[960px] mx-auto px-8 md:px-0 py-8 min-h-screen">
       <ItemSection
         id="all-products"
         title="All Products"
         items={products}
         loading={loading}
         error={error}
+        skeletonCount={itemsPerPage}
         className="mb-8"
       />
 
