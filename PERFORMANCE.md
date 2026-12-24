@@ -8,6 +8,15 @@
 - **Versi browser:** `Version 159.0.8154.113 (Official Build) (64-bit)`
 - **Build:** Hasil deploy `https://mini-project-integration-api.vercel.app/`
 - **Profil perangkat:** `Mobile`
-- **Pengaturan audit:** *(belum diisi)*
+- **Pengaturan audit:** Mode `Navigation`, Kategori `Performance`, `Accessibility`, `SEO`
 
 ---
+
+## 2. Audit Lighthouse Navigation
+
+| Pengujian ke- | Performance | Accessibility | SEO | LCP | CLS | TBT | Bukti |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Uji ke-1 | 87 | 100 | 83 | 3.9 s | 0.027 | 30 ms | [before-1.jpg](./audit/before-1.jpg) |
+| Uji ke-2 | 69 | 100 | 83 | 5.2 s | 0.221 | 30 ms | [before-2.jpg](./audit/before-2.jpg) |
+| Uji ke-3 | 76 | 100 | 83 | 3.9 s | 0.221 | 30 ms | [before-3.jpg](./audit/before-3.jpg) |
+| **Median Awal** | **76** | **100** | **83** | **3.9 s** | **0.221** | **30 ms** |  |
